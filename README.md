@@ -24,7 +24,6 @@ I build practical software products, Telegram bots, automation tools, and web ap
 | [AniSenior](https://github.com/prostagmail7-cyber/AniSenior) | AI-powered anime discovery Telegram bot |
 | [Kinochi Bot](https://github.com/prostagmail7-cyber/Kinochi-Bot) | Telegram bot project |
 | [Savdo1](https://github.com/prostagmail7-cyber/savdo1) | Telegram sales bot |
-| [Cinema Bot Repository](https://github.com/prostagmail7-cyber/cinema-bot-repository) | Cinema-themed web application |
 
 ## 🎯 Currently
 
