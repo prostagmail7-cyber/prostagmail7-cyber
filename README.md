@@ -1,16 +1,44 @@
-## Hi there 👋
 
-<!--
-**prostagmail7-cyber/prostagmail7-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm a Software Developer 👋
 
-Here are some ideas to get you started:
+### Python & Java Developer | Software Engineer | AI Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build software solutions, automation systems, Telegram bots, and web applications.
+
+## 🚀 About Me
+
+- 💻 Software Developer
+- 🐍 Python
+- ☕ Java
+- 🌐 Web Development
+- 🤖 Telegram Bot Development
+- 🧠 Interested in AI and Automation
+- 🚀 Building products and exploring new technologies
+
+## 🛠️ Technologies
+
+- Python
+- Java
+- Git & GitHub
+- REST APIs
+- SQL
+- Web Technologies
+
+## 📂 Featured Projects
+
+Coming soon...
+
+## 🎯 Current Goals
+
+- Build useful software products
+- Develop AI-powered applications
+- Create scalable SaaS platforms
+- Grow as a software engineer
+
+## 📫 Contact
+
+- GitHub: https://github.com/prostagmail7-cyber
+
+---
+
+*Building. Learning. Improving.*
