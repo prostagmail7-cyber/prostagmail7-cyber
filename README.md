@@ -1,44 +1,42 @@
+# Hey, I'm a Software Developer 👋
 
-# Hi, I'm a Software Developer 👋
-
-### Python & Java Developer | Software Engineer | AI Enthusiast
-
-I build software solutions, automation systems, Telegram bots, and web applications.
+I build practical software products, Telegram bots, automation tools, and web applications.
 
 ## 🚀 About Me
 
-- 💻 Software Developer
-- 🐍 Python
-- ☕ Java
-- 🌐 Web Development
-- 🤖 Telegram Bot Development
-- 🧠 Interested in AI and Automation
-- 🚀 Building products and exploring new technologies
+- 🐍 Interested in Python development
+- 🤖 Building Telegram bots and AI-powered tools
+- 🌐 Exploring web applications and automation
+- 🧩 Focused on turning ideas into useful products
+- 📚 Always learning and improving
 
-## 🛠️ Technologies
+## 🛠️ Tech & Tools
 
-- Python
-- Java
-- Git & GitHub
-- REST APIs
-- SQL
-- Web Technologies
+- **Languages:** Python, Java
+- **Development:** Telegram Bot API, REST APIs, Web Development
+- **Tools:** Git, GitHub, SQL
 
-## 📂 Featured Projects
+## 📌 Featured Projects
 
-Coming soon...
+| Project | Description |
+|---|---|
+| [CodeBattle UZ](https://github.com/prostagmail7-cyber/codebattle-uz) | Coding battle platform |
+| [AniSenior](https://github.com/prostagmail7-cyber/AniSenior) | AI-powered anime discovery Telegram bot |
+| [Kinochi Bot](https://github.com/prostagmail7-cyber/Kinochi-Bot) | Telegram bot project |
+| [Savdo1](https://github.com/prostagmail7-cyber/savdo1) | Telegram sales bot |
+| [Cinema Bot Repository](https://github.com/prostagmail7-cyber/cinema-bot-repository) | Cinema-themed web application |
 
-## 🎯 Current Goals
+## 🎯 Currently
 
-- Build useful software products
-- Develop AI-powered applications
-- Create scalable SaaS platforms
-- Grow as a software engineer
+- Building useful software products
+- Exploring AI integrations and automation
+- Improving my development skills
+- Turning side projects into real products
 
-## 📫 Contact
+## 🤝 Connect
 
-- GitHub: https://github.com/prostagmail7-cyber
+- GitHub: [@prostagmail7-cyber](https://github.com/prostagmail7-cyber)
 
 ---
 
-*Building. Learning. Improving.*
+*Build. Experiment. Improve.*
